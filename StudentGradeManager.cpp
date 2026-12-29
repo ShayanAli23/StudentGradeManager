@@ -1,4 +1,32 @@
+  /*
+==========================================
+       STUDENT GRADE MANAGEMENT SYSTEM
+==========================================
 
+Project Description:
+This project manages student academic records
+using C++ object-oriented programming.
+
+Main Features:
+1. Add new student records.
+2. Search students using roll numbers.
+3. Prevent duplicate roll numbers.
+4. Validate student marks.
+5. Calculate class average.
+6. Display student grades.
+
+Technologies Used:
+- C++
+- Classes and Objects
+- Map Data Structure
+- Object-Oriented Programming
+
+Project Update:
+Documentation improved by the project owner
+for GitHub collaboration and code review.
+
+==========================================
+*/
 #include <iostream>
 #include <map>
 #include <string>
@@ -63,11 +91,10 @@ public:
              << total / students.size() << endl;
     }
 };
-   // Feature update: Student Grade Manager
+   // Updated by project owner Ali for collaboration
 int main() {
     GradeBook book;
     int choice;
-
     do {
         cout << "\n1. Add Student";
         cout << "\n2. Search Student";
