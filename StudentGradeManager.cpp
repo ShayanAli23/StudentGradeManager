@@ -63,7 +63,7 @@ public:
              << total / students.size() << endl;
     }
 };
-
+   // Feature update: Student Grade Manager
 int main() {
     GradeBook book;
     int choice;
